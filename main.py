@@ -2,6 +2,18 @@ import streamlit as st
 import google.generativeai as genai
 import PIL.Image
 
+# --- THIS MUST BE THE FIRST 'st.' COMMAND ---
+st.set_page_config(
+    page_title="Viann 2.0",  # This is what the tab text will say
+    page_icon="favicon.jpeg", # The exact filename of your image
+    layout="centered"        # Optional: 'centered' or 'wide'
+)
+# ---------------------------------------------
+
+# The rest of your existing code starts down here...
+# st.sidebar.title("Settings")
+# st.title("Viann 2.0 ⚡")
+
 # --- PASTE YOUR API KEY HERE ---
 # Securely access the key from Streamlit Secrets
 import os
